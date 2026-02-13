@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { HeaderComponent } from "../header/header.component";
 import { FooterComponent } from "../footer/footer.component";
 import { TestimonialComponent } from "../testimonial/testimonial.component";
@@ -12,6 +12,14 @@ import { AuthorComponent } from "../author/author.component";
   templateUrl: './welcome.component.html',
   styleUrl: './welcome.component.css'
 })
-export class WelcomeComponent {
+
+
+export class WelcomeComponent implements OnInit {
+ 
+ constructor() { }
+ 
+  ngOnInit(): void {
+    
+  }
 
 }
