@@ -1,0 +1,49 @@
+.contact-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1F2937; /* dark text */
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Colors */
+.text-pink { color: #F472B6 !important; }
+.text-blue { color: #3B82F6 !important; }
+.btn-pink {
+  background-color: #F472B6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+}
+.btn-pink:hover {
+  background-color: #EC4899;
+  color: #fff;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+  background-color: #FFF5F9; /* soft pink card background */
+}
+
+/* Input focus */
+.form-control:focus {
+  border-color: #F472B6;
+  box-shadow: 0 0 0 0.2rem rgba(244,114,182,0.25);
+}
+
+/* Icons */
+.fas {
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-container .row {
+    flex-direction: column;
+  }
+  .card {
+    margin-bottom: 20px;
+  }
+}

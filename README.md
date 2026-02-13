@@ -1,27 +1,61 @@
-# MkdmAppUi
+# Digital Book E-Commerce Platform
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.3.
+## Overview
 
-## Development server
+This project is a **women-focused digital book e-commerce platform**, currently featuring the book:
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+**"Tout comprendre sur le cycle menstruel"**  
 
-## Code scaffolding
+The website allows users to:
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Learn about their menstrual cycle
+- Purchase the book securely
+- Download the book and PDF invoice
+- Contact support easily
 
-## Build
+The platform is designed to be **professional, responsive, and scalable** with future support for additional services.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+---
 
-## Running unit tests
+## Features Implemented
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+### Frontend (Angular + Bootstrap 5)
 
-## Running end-to-end tests
+- **Home Page**  
+  - Hero Section with book title, subtitle, image, and CTA  
+  - Value Proposition / Why This Book  
+  - Book Preview / Excerpts  
+  - Testimonials / Social Proof  
+  - Author Info / About  
+  - Final CTA with secure payment icon  
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- **Contact Page**  
+  - Modern, responsive form  
+  - Contact info card with FontAwesome icons  
+  - Pink → Blue theme, mobile-friendly  
 
-## Further help
+- **Legal Pages**  
+  - Terms & Conditions page  
+  - Privacy Policy page  
+  - Both pages styled with card-like lists, pink/blue theme, hover effects  
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- **Page Not Found**  
+  - Modern design, central icon  
+  - Friendly message and “Back to Store” button  
+  - Pink / Blue color accents  
+
+---
+
+### Backend (Spring Boot)
+
+- Order management & status tracking (PENDING → PAID)  
+- Stripe Checkout integration  
+- Stripe Webhook verification  
+- PDF invoice generation (OpenPDF)  
+- Secure download token system  
+- Email notifications with download links  
+
+---
+
+## Project Structure
+

@@ -1,0 +1,73 @@
+/* Container */
+.terms-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1F2937; /* dark text for readability */
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Page Title */
+.terms-container h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #F472B6; /* pink primary */
+  text-align: center;
+}
+
+/* Section headings */
+.terms-container h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #3B82F6; /* blue secondary */
+  margin-bottom: 15px;
+  margin-top: 30px;
+}
+
+/* Paragraphs */
+.terms-container p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* List Group Items */
+.terms-container .list-group-item {
+  background-color: #FDF2F8; /* light pinkish background */
+  border: none;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  color: #1F2937;
+  transition: transform 0.2s ease;
+}
+
+.terms-container .list-group-item:hover {
+  background-color: #FECFE8; /* slightly darker pink on hover */
+  transform: translateX(4px);
+}
+
+/* Links */
+.terms-container a {
+  color: #F472B6; /* pink links */
+  text-decoration: underline;
+}
+
+.terms-container a:hover {
+  color: #3B82F6; /* blue hover */
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .terms-container h1 {
+    font-size: 2rem;
+  }
+  .terms-container h2 {
+    font-size: 1.3rem;
+  }
+  .terms-container .list-group-item {
+    font-size: 0.95rem;
+    padding: 10px 15px;
+  }
+}

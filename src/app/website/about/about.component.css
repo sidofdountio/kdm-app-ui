@@ -1,0 +1,45 @@
+.author-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.author-section {
+  background-color: #fff0f3;
+  color: #333;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.author-bio {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+
+.mission-section{
+  background-color: #f0f8ff;
+  color: #333;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.mission-statement{
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+@media (max-width: 576px) {
+  .author-photo {
+    width: 120px;
+    height: 120px;
+  }
+  .author-bio {
+    font-size: 0.95rem;
+  }
+}
+

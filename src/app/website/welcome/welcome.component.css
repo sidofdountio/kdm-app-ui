@@ -1,0 +1,155 @@
+.hero-section {
+  background-color: #FFE5E5;
+
+  h1 {
+    color: #1C1C1E;
+  }
+
+  p.lead {
+    color: #555555;
+    font-size: 1.2rem;
+  }
+
+  .btn-danger {
+    background-color: #FF4757;
+    border: none;
+    transition: background-color 0.2s;
+
+    &:hover {
+      background-color: #FF6B81;
+    }
+  }
+
+  i {
+    vertical-align: middle;
+  }
+
+  .d-flex span {
+    font-weight: 500;
+    color: #1C1C1E;
+  }
+}
+
+
+/*  why-book*/
+.why-book {
+  h2 {
+    color: #1C1C1E;
+    font-size: 2rem;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 1rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    h5 {
+      color: #1C1C1E;
+    }
+
+    p {
+      color: #555555;
+    }
+  }
+
+  .icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: #FF4757;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+  }
+
+  i {
+    color: #fff;
+  }
+}
+
+/* Book preview */
+.book-preview {
+  background-color: #fff;
+
+  h2 {
+    color: #1C1C1E;
+    font-size: 2rem;
+  }
+
+  p {
+    font-size: 1rem;
+    color: #555;
+  }
+
+  .btn-danger {
+    background-color: #FF4757;
+    border: none;
+    transition: 0.3s;
+
+    &:hover {
+      background-color: #FF6B81;
+    }
+  }
+}
+
+/* BOTTOM CTA */
+
+.cta-section {
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  color: #fff;
+  padding: 80px 20px;
+  border-radius: 20px;
+  margin-top: 50px;
+}
+
+.cta-title {
+  font-size: 2.2rem;
+}
+
+.cta-subtext {
+  font-size: 1.1rem;
+  max-width: 650px;
+  margin: 0 auto 30px auto;
+}
+
+.cta-benefits li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.cta-btn {
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 50px;
+  background-color: #ff4757;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #e63946;
+  transform: translateY(-3px);
+}
+
+.trust-text {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-top: 10px;
+}
+
+@media (max-width: 576px) {
+  .cta-btn {
+    width: 100%;
+  }
+  .cta-benefits li {
+    font-size: 0.95rem;
+  }
+}
+

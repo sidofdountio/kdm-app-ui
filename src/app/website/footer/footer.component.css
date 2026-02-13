@@ -1,0 +1,23 @@
+/* footer.component.scss */
+
+.footer {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+
+  h5, h6 {
+    color: #FF6B81;
+  }
+
+  a {
+    color: #ffffff;
+    transition: color 0.2s;
+
+    &:hover {
+      color: #FF6B81;
+      text-decoration: underline;
+    }
+  }
+
+  hr {
+    border-color: #333333;
+  }
+}

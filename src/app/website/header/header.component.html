@@ -1,0 +1,44 @@
+<!-- header.component.html -->
+
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#e0495f;">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold fs-4" routerLink="/">
+      Santé et cycle menstruel
+    </a>
+
+    <!-- Mobile toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navigation -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link text-white fw-medium" routerLink="/books" routerLinkActive="active">
+            Books
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white fw-medium" routerLink="/about" routerLinkActive="active">
+            About
+          </a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link text-white fw-medium" routerLink="/contact" routerLinkActive="active">
+            Contact
+          </a>
+        </li>
+      </ul>
+
+     
+
+    </div>
+  </div>
+</nav>
